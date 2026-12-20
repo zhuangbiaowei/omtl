@@ -1,0 +1,30 @@
+# Changelog
+
+## OMTL-1.0 — 2026-12-20
+
+Initial release.
+
+- `LICENSE`: full text of the Open-Model Training License, version 1.0.
+  - §1.6 defines "Training Use" broadly (training, fine-tuning, RLHF/DPO,
+    distillation, evaluation, benchmarks, embeddings, RAG indexes, synthetic
+    data, dataset assembly).
+  - §1.7-1.8 define "Open Model" by reference to OSAID v1.0, with Annex A as
+    the fallback test.
+  - §1.9 and §3.2 require an OMTL-Conformant Release, so the condition
+    travels downstream.
+  - §3.4 reserves text-and-data-mining rights (EU DSM Art. 4(3), UK CDPA
+    s.29A).
+  - §3.5 exempts use of general-purpose AI assistants on the work.
+  - §3.7 blocks circumvention via affiliates, hosted APIs and Outputs.
+  - §4 provides automatic termination with a 30-day cure for a first breach.
+- `ADDENDUM.md`: one-clause version for projects that must keep an existing
+  license (MIT/Apache-2.0/BSD).
+- `METADATA.md`: SPDX, package-manifest, REUSE and dataset-card snippets.
+- `FAQ.md`, `README.md`, `README.zh-CN.md`, `robots.txt.example`.
+
+### Notes
+
+- Source-available, not OSI-approved (OSD §6: no discrimination against fields
+  of endeavour).
+- No "or later version" clause in 1.0.
+- Not legal advice.
