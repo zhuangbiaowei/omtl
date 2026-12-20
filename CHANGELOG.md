@@ -37,3 +37,5 @@ Initial release.
 - `ADDENDUM.md` text rewritten to match.
 - References to Annex A removed from `README.md`, `README.zh-CN.md`,
   `METADATA.md`, `FAQ.md`.
+- `README.md`, `README.zh-CN.md` and `FAQ.md` rewritten in plain language:
+  shorter sentences, no jargon, same section numbers.
