@@ -8,8 +8,8 @@ Initial release.
   - §1.6 defines "Training Use" broadly (training, fine-tuning, RLHF/DPO,
     distillation, evaluation, benchmarks, embeddings, RAG indexes, synthetic
     data, dataset assembly).
-  - §1.7-1.8 define "Open Model" by reference to OSAID v1.0, with Annex A as
-    the fallback test.
+  - §1.7-1.8 define "Open Model" by reference to OSAID v1.0; §1.8 also states
+    the test directly, so the license keeps its meaning if OSAID changes.
   - §1.9 and §3.2 require an OMTL-Conformant Release, so the condition
     travels downstream.
   - §3.4 reserves text-and-data-mining rights (EU DSM Art. 4(3), UK CDPA
@@ -28,3 +28,12 @@ Initial release.
   of endeavour).
 - No "or later version" clause in 1.0.
 - Not legal advice.
+
+## OMTL-1.0 (revision, same version date) — 2026-12-20
+
+- `LICENSE` rewritten in plain English: shorter sentences, no annexes, same
+  clause numbering (§1.1-1.10, §2, §3.1-3.7, §4.1-4.5, §5-7) so existing
+  cross-references still hold. The openness test is now in §1.8 directly.
+- `ADDENDUM.md` text rewritten to match.
+- References to Annex A removed from `README.md`, `README.zh-CN.md`,
+  `METADATA.md`, `FAQ.md`.

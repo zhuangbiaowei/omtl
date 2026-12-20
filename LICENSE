@@ -5,274 +5,185 @@ SPDX-License-Identifier: LicenseRef-OMTL-1.0
 Copyright (c) 2026 zhuang biaowei
 
 --------------------------------------------------------------------------------
-PREAMBLE
+IN SHORT
 --------------------------------------------------------------------------------
 
-This License releases a work to everyone, for every purpose, including the
-training of artificial-intelligence models — on one condition: a model that
-learns from the work must itself be open.
+You may use this work for anything, including training AI. There is one rule:
+a model that learns from this work must itself be open.
 
-The condition is a property, not an identity. No organization, product or person
-is named or excluded. Openness is measured against the Open Source AI Definition
-published by the Open Source Initiative, so that the condition keeps its meaning
-as the field changes, and so that it cannot be gamed by renaming a model or a
-company.
-
-*This is a source-available license, not an OSI-approved open-source license and
-not a Free Software license: the Open Source Definition (§6, No Discrimination
-Against Fields of Endeavor) does not permit a condition on how a work may be
-used. Section 3.2 is such a condition. It is deliberate, and it is the point.*
-*This text is not legal advice.*
+That paragraph is a summary. If it and the numbered text below ever disagree,
+the numbered text wins. This text is not legal advice.
 
 --------------------------------------------------------------------------------
-1. DEFINITIONS
+1. WORDS USED HERE
 --------------------------------------------------------------------------------
 
-1.1 "Licensor" means the copyright holder named above, or such other party as
-    may be entitled to apply this License to the Work.
+1.1 "Licensor" is the copyright holder named above.
 
-1.2 "Work" means the software, source code, documentation, prose, data,
-    datasets, benchmarks, model weights, prompts, configurations and other
-    material to which this License is applied by the Licensor.
+1.2 "Work" is the code, text, data, benchmarks, model files or other material
+    this license is attached to.
 
-1.3 "You" means an individual or legal entity exercising rights under this
-    License.
+1.3 "You" is the person or organization using the Work.
 
-1.4 "Model" means any machine-learning or artificial-intelligence system,
-    including its parameters or weights, and any adaptation, fine-tune,
-    adapter, merge, quantisation, distilment, preference-optimised variant or
-    other derivative of a Model.
+1.4 "Model" is any AI or machine-learning model, including its weights, and
+    anything made from one: a fine-tune, an adapter, a merge, a distilled
+    version, a version changed by reinforcement learning.
 
-1.5 "Resulting Model" means a Model trained on, distilled from, embedded from,
-    or evaluated against the Work (in whole or in part, including any
-    derivative of the Work), and any Model derived from a Resulting Model,
-    transitively.
+1.5 "Resulting Model" is a Model trained on, distilled from, embedded from or
+    tested against the Work, and any Model made from such a Model, at any
+    number of steps.
 
-1.6 "Training Use" means any of the following, in whole or in part, whether
-    performed directly or through a third party:
+1.6 "Training Use" means any of these, in whole or in part:
+    (a) training, pre-training, fine-tuning or adapter training;
+    (b) reinforcement learning, RLHF, DPO or any other tuning of a Model's
+        behaviour;
+    (c) distillation, making synthetic data, or any other way of letting a
+        Model learn from the Work, from something made from it, or from
+        outputs made from it;
+    (d) evaluation, benchmarking, scoring or probing, including building a
+        test set from the Work;
+    (e) building embeddings, vector indexes or retrieval stores (RAG) from
+        the Work;
+    (f) collecting or labelling a dataset for any of (a) to (e).
 
-    (a) training, pre-training, continued pre-training, fine-tuning,
-        instruction tuning or adapter training;
-    (b) reinforcement learning, RLHF, RLAIF, DPO or any other preference
-        optimisation, reward modelling or alignment procedure;
-    (c) knowledge distillation, synthetic-data generation or any other process
-        that causes a Model to learn from the Work, its derivatives, or
-        outputs derived from the Work;
-    (d) evaluation, benchmarking, scoring, probing or capability measurement
-        (including constructing a benchmark, test set or leaderboard from the
-        Work);
-    (e) constructing embeddings, vector indexes, retrieval corpora, RAG
-        stores or caches derived from the Work;
-    (f) assembling, labelling or filtering a dataset, corpus or training set
-        for any of (a)-(e).
+1.7 "OSAID" is the Open Source AI Definition, version 1.0, published by the
+    Open Source Initiative at https://opensource.org/ai/open-source-ai-definition.
 
-1.7 "Open Source AI Definition" or "OSAID" means version 1.0 of the Open Source
-    AI Definition published by the Open Source Initiative at
-    https://opensource.org/ai/open-source-ai-definition, read together with
-    Annex A. If OSAID is withdrawn, or is revised so that it no longer
-    expresses the criteria in Annex A, Annex A governs.
+1.8 "Open Model" is a Model that anyone may use, study, change and share for
+    any purpose, and that is made available together with (i) the code to
+    build and run it, (ii) its weights, and (iii) clear information about the
+    data it was trained on. It must be released under terms that do not
+    restrict any of those freedoms for any person or any kind of use. Weights
+    alone, a hosted API alone, or weights plus a policy that bans some uses,
+    do not make an Open Model. OSAID is the reference test; if OSAID is
+    withdrawn or no longer expresses this paragraph, this paragraph governs.
 
-1.8 "Open Model" means a Model that, at the date of the act in question,
-    satisfies OSAID — including the freedoms to use, study, modify and share
-    the Model for any purpose, and the availability of the code used to build
-    and run it, of the model parameters, and of sufficiently detailed
-    information about the data used to train it. A Model that is released only
-    as weights, or only as a hosted service, or under terms that restrict any
-    of those freedoms as to any person or field of endeavour, is not an
-    Open Model.
+1.9 "OMTL-Conformant Release" is a release of a Model that is an Open Model
+    and is released under terms that include rule 3.2, so that rule binds
+    everyone who receives the Model and every Model made from it.
 
-1.9 "OMTL-Conformant Release" means a release of a Model that (a) is an Open
-    Model, and (b) is made under terms that include the Openness Condition in
-    Section 3.2 and this Section, so that the condition binds every recipient
-    and every downstream Model.
-
-1.10 "Output" means any content generated by a Model.
+1.10 "Output" is anything generated by a Model.
 
 --------------------------------------------------------------------------------
-2. GRANT OF RIGHTS
+2. WHAT YOU CAN DO
 --------------------------------------------------------------------------------
 
-Subject to the conditions in Section 3, the Licensor grants You a worldwide,
-royalty-free, non-exclusive licence to:
+Subject to section 3, the Licensor gives You a worldwide, royalty-free,
+non-exclusive license to:
 
-2.1 use, copy, reproduce, modify, adapt, translate, merge, publish, distribute,
-    sublicense and sell copies of the Work and of derivative works of it; and
+2.1 use, copy, change, merge, publish, share, sublicense and sell the Work and
+    anything made from it; and
 
 2.2 use the Work for any purpose, including commercial purposes and including
-    Training Use, provided Section 3.2 is satisfied.
+    Training Use, as long as rule 3.2 is kept.
 
-Rights in the Work are granted, not sold. The Licensor reserves all rights not
-expressly granted by this License.
-
---------------------------------------------------------------------------------
-3. CONDITIONS
---------------------------------------------------------------------------------
-
-Your rights under Section 2 are conditional on the following.
-
-3.1 Attribution and notices.
-    You must (a) retain the copyright notice above, this License, and any
-    notice supplied with the Work; (b) give appropriate credit to the Licensor;
-    (c) indicate if You modified the Work; and (d) not remove or obscure any
-    notice that this Work is licensed under OMTL-1.0. You may not use the
-    Licensor's name or trademarks to endorse or promote a Resulting Model
-    without written permission.
-
-3.2 The Openness Condition (core condition).
-    If You make any Training Use of the Work, then:
-
-    (a) every Resulting Model must be an Open Model at the time of the act;
-    (b) every Resulting Model must be made available as an OMTL-Conformant
-        Release, so that the condition travels with it to its recipients and
-        to every Model derived from it;
-    (c) You must identify the Work by name and canonical location, and include
-        a copy of this License, with the Resulting Model's distribution and in
-        the documentation of the Resulting Model;
-    (d) You must state, in that documentation, that the Resulting Model was
-        trained on or otherwise derived from the Work.
-
-    If You cannot, or do not, satisfy (a)-(d), You have no licence for that
-    Training Use. The use is then outside the scope of this License and is an
-    infringement of the Licensor's copyright, together with any breach of the
-    other conditions of this License.
-
-3.3 Pass-through.
-    Any redistribution of the Work, or of a derivative work of the Work, must
-    be under this License, without additional terms that restrict any right
-    granted here. You must not impose, and must not purport to impose, on any
-    recipient, any licence, terms of service, crawler policy or technical
-    measure that would defeat Section 3.2 or this Section.
-
-3.4 Text and data mining reservation.
-    The Licensor reserves all rights of text and data mining and of
-    computational analysis of the Work, including under Article 4(3) of
-    Directive (EU) 2019/790, section 29A of the UK Copyright, Designs and
-    Patents Act 1988, and any equivalent provision in any other jurisdiction.
-    No such right is granted except as expressly stated in this License, and
-    any machine-readable reservation made by the Licensor (including in
-    robots.txt, in dataset metadata or in a TDM reservation protocol) gives
-    effect to this reservation.
-
-3.5 Use of AI assistants.
-    Nothing in this License prevents You from using a general-purpose AI
-    assistant, coding assistant, agent or IDE to read, explain, modify or work
-    with the Work for Your own permitted purpose, including temporary
-    embeddings or indexes that are not shared with others — provided the
-    provider of that tool does not make Training Use of the Work.
-
-3.6 Third-party material.
-    This License does not apply to material in the Work that the Licensor is
-    not entitled to license. All upstream licences and notices must be kept.
-
-3.7 No circumvention.
-    You must not achieve by other means — through an affiliate, a contractor, a
-    service provider, a hosted API, a renamed or re-hosted Model, or by
-    producing Outputs and using the Outputs for Training Use — anything that
-    Section 3.2 would prohibit. Training Use of the Outputs of a Model is
-    Training Use of the Work.
+These rights are given, not sold. Anything not given here is reserved.
 
 --------------------------------------------------------------------------------
-4. TERMINATION AND CURE
+3. WHAT YOU MUST DO
 --------------------------------------------------------------------------------
 
-4.1 Any breach of Section 3 terminates Your rights under this License
-    automatically, as to You.
+3.1 Keep the notice. Keep this copyright notice, this license and any notice
+    that came with the Work. Give credit. Say if You changed the Work. Do not
+    use the Licensor's name or trademarks to promote a Resulting Model without
+    written permission.
 
-4.2 A first breach of Section 3 may be cured if, within thirty (30) days of
-    receiving written notice describing the breach, You: (a) cease the
-    breaching conduct; (b) delete every Resulting Model, parameter set,
-    embedding store, index, dataset and corpus built in breach; (c) bring any
-    attribution or notice required by Section 3.1 into compliance; and
-    (d) confirm (b)-(c) to the Licensor in writing. On such cure, Your rights
-    are reinstated.
+3.2 The one rule. If You make any Training Use of the Work, then every
+    Resulting Model must:
+    (a) be an Open Model;
+    (b) be released as an OMTL-Conformant Release, so that this rule passes on
+        to the people who get it from You and to every Model built from it;
+    (c) come with the Work's name and where to find it, and a copy of this
+        license; and
+    (d) say that it was trained on or made from the Work.
 
-4.3 A deliberate breach, or a breach after cure, is not curable.
+    If You do not do this, You have no license for that Training Use. Using
+    the Work without a license breaks copyright law.
 
-4.4 On termination: (a) every licence granted by You under this License to any
-    recipient in compliance with it survives as to that recipient; (b) You must
-    stop all use of the Work; and (c) Sections 3.2, 3.4, 4, 5, 6 and 7 survive.
+3.3 Pass it on. If You share the Work or anything made from it, it must stay
+    under this license. Do not add terms, policies or technical blocks that
+    get around rule 3.2.
 
-4.5 A breach does not limit the Licensor's rights at law or in equity, including
-    the right to an injunction or to damages.
+3.4 Text and data mining. All rights to mine the Work for text and data are
+    reserved, including under Article 4(3) of EU Directive 2019/790 and
+    section 29A of the UK Copyright, Designs and Patents Act 1988. This
+    license gives You no mining rights except what it says here. A
+    machine-readable notice (in robots.txt, dataset metadata or a TDM
+    protocol) makes this reservation known.
 
---------------------------------------------------------------------------------
-5. DISCLAIMER OF WARRANTY
---------------------------------------------------------------------------------
+3.5 Your own AI assistant. You may use a general-purpose AI assistant, coding
+    assistant or agent to read, explain or change the Work for Your own
+    allowed purpose, including temporary embeddings or indexes You do not
+    share, as long as the provider of that tool does not make Training Use of
+    the Work.
 
-THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. THE LICENSOR DOES
-NOT WARRANT THAT THE WORK IS ACCURATE, COMPLETE OR FREE OF THIRD-PARTY CLAIMS,
-NOR THAT ANY USE OF IT WILL BE LAWFUL IN ANY JURISDICTION.
+3.6 Third-party material. This license does not cover material in the Work
+    that the Licensor is not allowed to license. Keep all upstream notices.
 
---------------------------------------------------------------------------------
-6. LIMITATION OF LIABILITY
---------------------------------------------------------------------------------
-
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT WILL THE LICENSOR BE LIABLE
-FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY OR CONSEQUENTIAL
-DAMAGES (INCLUDING LOSS OF DATA, PROFITS, BUSINESS OR GOODWILL), HOWEVER
-CAUSED, ARISING OUT OF THIS LICENSE OR THE USE OF THE WORK, WHETHER IN
-CONTRACT, TORT OR OTHERWISE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
-DAMAGES.
-
---------------------------------------------------------------------------------
-7. MISCELLANEOUS
---------------------------------------------------------------------------------
-
-7.1 If any provision of this License is held unenforceable, it will be
-    enforced to the minimum extent necessary and the remaining provisions
-    remain in effect.
-
-7.2 No failure by the Licensor to exercise a right is a waiver of it.
-
-7.3 This License is the entire licence granted by the Licensor in the Work and
-    supersedes any prior contrary agreement, unless the Licensor has granted
-    You a separate written licence or signed agreement.
-
-7.4 This License is version 1.0. It applies as stated and does not include any
-    "or later version" right unless the Licensor adds one in writing. The
-    Licensor may publish later versions, which are distinct licences.
-
-7.5 Nothing in this License grants a licence to any trademark of the Licensor.
-
-7.6 This License is governed by the law applicable to the Licensor's place of
-    residence, without regard to conflict-of-laws rules, except that the
-    reservation in Section 3.4 applies according to the law of the jurisdiction
-    whose text and data mining right is invoked.
+3.7 No dodging. You may not do, through another company, a contractor, a
+    service provider, a hosted API, a renamed or re-hosted Model, or by taking
+    a Model's Output and training on it, anything that rule 3.2 forbids.
+    Training on the Output of a Model is Training Use of the Work.
 
 --------------------------------------------------------------------------------
-ANNEX A — MINIMUM OPENNESS TEST
+4. IF SOMEONE BREAKS THE RULES
 --------------------------------------------------------------------------------
 
-A Model is an Open Model for the purposes of Section 1.8 only if all of the
-following hold at the date of the act in question:
+4.1 Any breach of section 3 ends Your rights under this license at once.
 
-A.1 Freedoms: the licences applicable to the Model grant every recipient and
-    every user the freedom to:
-    (a) use the Model for any purpose;
-    (b) study how the Model works and inspect its components;
-    (c) modify the Model, including fine-tuning and adaptation;
-    (d) share the Model, including modified versions, for any purpose.
+4.2 A first breach can be fixed. Within thirty (30) days of written notice
+    You must: (a) stop the breach; (b) delete every Resulting Model, weight
+    set, embedding store, index, dataset and corpus made from the Work;
+    (c) restore any notice or credit required by rule 3.1; and (d) confirm
+    (b) and (c) to the Licensor in writing. Then Your rights come back.
 
-A.2 Availability of components: the Model is made available together with:
-    (a) the complete source code used to build and run it;
-    (b) the model parameters or weights;
-    (c) sufficiently detailed information about the data used to train it,
-        including its provenance, scope and characteristics, and the manner in
-        which consent or permission for its use was obtained; and
-    (d) a licence that does not discriminate against any person or field of
-        endeavour as to any of the freedoms in A.1.
+4.3 A deliberate breach, or a breach after a cure, cannot be fixed.
 
-A.3 No downstream restriction: no licence, terms of service, technical
-    measure, acceptable-use policy or crawler policy applicable to the Model
-    may restrict any of the freedoms in A.1 as to any person or field of
-    endeavour.
+4.4 When the license ends: (a) anyone who received the Work properly keeps
+    their license; (b) You must stop using the Work; (c) rules 3.2, 3.4, 4, 5,
+    6 and 7 continue to apply.
 
-A Model that does not satisfy A.1, A.2 and A.3 is not an Open Model. Annex A
-is the governing test whenever OSAID does not, or no longer, resolves the
-question.
+4.5 The Licensor keeps all other rights, including the right to go to court
+    for an order to stop and for damages.
 
 --------------------------------------------------------------------------------
-END OF LICENCE
+5. NO WARRANTY
+--------------------------------------------------------------------------------
+
+THE WORK IS PROVIDED "AS IS", WITH NO WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE
+AND NON-INFRINGEMENT. NOTHING HERE PROMISES THE WORK IS ACCURATE, COMPLETE,
+LAWFUL FOR YOUR USE, OR FREE OF THIRD-PARTY CLAIMS.
+
+--------------------------------------------------------------------------------
+6. LIMIT OF LIABILITY
+--------------------------------------------------------------------------------
+
+AS FAR AS THE LAW ALLOWS, THE LICENSOR IS NOT LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL OR CONSEQUENTIAL LOSS OR DAMAGE (INCLUDING LOST DATA,
+PROFITS, BUSINESS OR GOODWILL) ARISING FROM THIS LICENSE OR THE WORK, UNDER
+CONTRACT, TORT OR ANY OTHER THEORY, EVEN IF WARNED OF THE RISK.
+
+--------------------------------------------------------------------------------
+7. THE REST
+--------------------------------------------------------------------------------
+
+7.1 If one part of this license is void, the rest still stands.
+
+7.2 Not enforcing a right is not giving it up.
+
+7.3 This is the whole license, unless the Licensor has signed a separate
+    written agreement with You.
+
+7.4 This license is version 1.0. It has no "or later version" right unless the
+    Licensor adds one in writing.
+
+7.5 This license gives no trademark rights.
+
+7.6 This license is governed by the law of the Licensor's home country,
+    without regard to conflict-of-laws rules. The reservation in rule 3.4
+    applies under the law of the place whose mining right is claimed.
+
+--------------------------------------------------------------------------------
+END OF LICENSE
 --------------------------------------------------------------------------------

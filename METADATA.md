@@ -55,7 +55,7 @@ extra_gated_prompt: >-
 license: LicenseRef-OMTL-1.0
 training_use:
   allowed: true
-  condition: resulting Model must be an Open Model (OSAID v1.0 + Annex A) and
+  condition: resulting Model must be an Open Model (rule 1.8) and
     an OMTL-Conformant Release
 tdm_reservation: true
 ```

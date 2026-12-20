@@ -27,13 +27,13 @@ equally to every lab, and cannot be gamed by re-branding.
 
 It is, if it satisfies both of these:
 
-1. **OSAID v1.0** — you can use, study, modify and share it for any purpose,
-   and you make available the code used to build and run it, the parameters,
-   and sufficiently detailed information about the training data, under a
-   license that does not discriminate against any person or field of endeavour;
-2. **Annex A** of the license — no terms of service, acceptable-use policy or
-   technical measure that restricts any of the above freedoms as to any person
-   or field.
+1. **Rule 1.8, Open Model** — you can use, study, change and share it for any
+   purpose, and you make available the code to build and run it, the weights,
+   and clear information about the training data, under terms that do not
+   restrict those freedoms for any person or any kind of use;
+2. **Rule 3.2** — no terms of service, acceptable-use policy or technical
+   block that restricts any of the above freedoms for any person or use, and
+   the condition is passed on to whoever receives the model.
 
 Weights alone are not enough. Weights plus an acceptable-use policy that bans
 some categories of use are not enough. A hosted API is not an Open Model.
@@ -46,7 +46,7 @@ you must identify this work and include a copy of the license with your model.
 
 ## What about evaluation and benchmarks?
 
-Evaluation, benchmarking, scoring and probing are "Training Use" (§1.6(d)),
+Evaluation, benchmarking, scoring and probing count as "Training Use" (§1.6(d)),
 because a benchmark score is a capability transfer. If you want a closed model
 evaluated against the work, the Licensor must grant that separately in writing.
 Benchmarks published under `OMTL-1.0` are usable by open models, and by closed

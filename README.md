@@ -50,7 +50,8 @@ draining it.
 
 "Is Llama open?" is not a matter of opinion under this license: a model that
 ships weights but not the code, the parameters' full terms, or sufficient
-information about its training data fails Annex A, and is not an Open Model.
+information about its training data fails the test in §1.8, and is not an Open
+Model.
 
 ## Apply it to your repo
 
@@ -91,7 +92,7 @@ machine-readably; see [robots.txt.example](./robots.txt.example).
 
 | File | What it is |
 |---|---|
-| [`LICENSE`](./LICENSE) | The full license text, including Annex A (Minimum Openness Test) |
+| [`LICENSE`](./LICENSE) | The full license text: 7 short rules and the definitions |
 | [`ADDENDUM.md`](./ADDENDUM.md) | One-clause version for projects that must keep an existing license |
 | [`METADATA.md`](./METADATA.md) | SPDX, package-manifest and dataset-card snippets |
 | [`FAQ.md`](./FAQ.md) | Plain-language answers, including "is my model open?" |
