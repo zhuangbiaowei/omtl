@@ -6,10 +6,13 @@
 
 **Open work in, open models out.**
 
-`OMTL-1.0` is a simple license for code, docs, text, datasets, benchmarks and
-model files. Anyone may use, change, share and sell the work — including for AI
-training, including commercially — free of charge, with nothing to sign up for.
-One condition: **a model that learns from the work must itself be open.**
+`OMTL-1.0` is a simple license for anything that can be used to train a model:
+code, docs, articles, books, datasets, benchmarks, model files, images, audio,
+video. Rule 1.2 lists every category, so there is no vague "any material"
+phrase for a court to guess at. Anyone may use, change, share and sell the work
+— including for AI training, including commercially — free of charge, with
+nothing to sign up for. One condition: **a model that learns from the work must
+itself be open.**
 
 No company is named. There is no list of banned vendors to keep up to date.
 "Open" is a test you can check: does the model meet the

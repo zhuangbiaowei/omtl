@@ -11,6 +11,10 @@ IN SHORT
 You may use this work for anything, including training AI. There is one rule:
 a model that learns from this work must itself be open.
 
+This license can be attached to any material that can be used to train a
+model: source code, documentation, books, papers, datasets, benchmarks, model
+files, images, audio, video. Rule 1.2 lists them.
+
 That paragraph is a summary. If it and the numbered text below ever disagree,
 the numbered text wins. This text is not legal advice.
 
@@ -20,8 +24,23 @@ the numbered text wins. This text is not legal advice.
 
 1.1 "Licensor" is the copyright holder named above.
 
-1.2 "Work" is the code, text, data, benchmarks, model files or other material
-    this license is attached to.
+1.2 "Work" means all of the following material to which this license is
+    attached, in any form or medium, in whole or in part:
+    (a) software: source code, object code, scripts, build files,
+        configurations, and the documentation of them;
+    (b) written material: documentation, articles, books, papers, notes,
+        prompts, translations and annotations;
+    (c) data: datasets, corpora, databases, collections, labels, metadata, and
+        training or evaluation data;
+    (d) benchmarks: test sets, tasks, scoring scripts and results;
+    (e) model material: weights, parameters, checkpoints, adapters,
+        tokenizers and model cards;
+    (f) media: images, audio, video, and 3D or other assets;
+    (g) any other material in the repository, package or distribution that
+        carries this license.
+
+    Each item above is covered whichever form it takes, and a part of the Work
+    is covered as well as the whole.
 
 1.3 "You" is the person or organization using the Work.
 

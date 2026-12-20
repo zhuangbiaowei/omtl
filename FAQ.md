@@ -15,6 +15,21 @@ people building open models too. OMTL-1.0 says: **use it, but the model you
 build has to be open.** That rewards the behaviour we want instead of only
 forbidding what we don't.
 
+## What can I put under this license?
+
+Anything that can be used to train a model. Rule 1.2 lists the categories:
+software (source code, object code, scripts, build files, configurations);
+written material (documentation, articles, books, papers, notes, prompts,
+translations, annotations); data (datasets, corpora, databases, collections,
+labels, metadata, training or evaluation data); benchmarks (test sets, tasks,
+scoring scripts, results); model material (weights, parameters, checkpoints,
+adapters, tokenizers, model cards); media (images, audio, video, 3D assets);
+and anything else in the same repository, package or distribution that carries
+the license. A part of the work is covered as well as the whole.
+
+The list is written out on purpose. A court reads a list, not a phrase like
+"anything that could be used for training".
+
 ## Why not name a specific company?
 
 Because names go out of date, and a company can get around a name through a

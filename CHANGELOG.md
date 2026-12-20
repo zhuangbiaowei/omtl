@@ -39,3 +39,7 @@ Initial release.
   `METADATA.md`, `FAQ.md`.
 - `README.md`, `README.zh-CN.md` and `FAQ.md` rewritten in plain language:
   shorter sentences, no jargon, same section numbers.
+- Rule 1.2 now lists the covered material by category (software, written
+  material, data, benchmarks, model material, media, plus a bounded residual:
+  anything else in the same repository, package or distribution that carries
+  the license). No open-ended wildcard. A new FAQ entry says the same.

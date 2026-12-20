@@ -16,9 +16,12 @@ OMTL-1.0 ADDENDUM (Openness Condition), Version 1.0
 SPDX-License-Identifier: LicenseRef-OMTL-1.0
 
 This addendum adds one rule to the license this work already has (the "Base
-License"). Where the two disagree, this addendum wins. Words have the meaning
-given in the Open-Model Training License (OMTL-1.0); "Open Model" is the test
-in rule 1.8 of OMTL-1.0.
+License"). It can be attached to any material that can be used to train a
+model: source code, documentation, books, papers, datasets, benchmarks, model
+files, images, audio, video. Where the two disagree, this addendum wins. Words
+have the meaning given in the Open-Model Training License (OMTL-1.0); the
+material covered ("the work") is listed in rule 1.2 of OMTL-1.0; "Open Model"
+is the test in rule 1.8 of OMTL-1.0.
 
 1. The rule. You may use the work for any purpose, including Training Use, as
    long as every Resulting Model:
